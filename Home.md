@@ -7,6 +7,12 @@ This code is forked from HPCG.
 
 It's possible that it could all be merged, but one app is very different from the other two, and this hasn't been attempted at this stage.
 
+### Interaction with reframe/spack
+
+The easiest way to integrate with Spack is to tag a release.
+Several tags have been made [when stop tweaking code, make ones with definitive names and stick to them]
+
+
 ### Original
 
 This preserves the status of HPCG at the forking point.
