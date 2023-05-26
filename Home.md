@@ -39,5 +39,7 @@ https://github.com/NCAS-CMS/hpcg_27ptStencil/tree/lfric_stencil_data lfric_stenc
 - No Multigrid is attempted for this 
 - Halo exchange is commented out
 - The program begins as usual, but then rank 0 will read in an extra datafile: https://github.com/NCAS-CMS/hpcg_27ptStencil/blob/lfric_stencil_data/dinodump.dat and broadcast this to other ranks.
+- An additional data file, [hpcg.dat](https://github.com/NCAS-CMS/hpcg_27ptStencil/blob/lfric_stencil_data/bin/hpcg.dat) is required.
+The could could be rewritten without this.
 They all solve the same CG problem, which has been symmetrized so as to converge
 - Some of the testing at the start is commented out too
