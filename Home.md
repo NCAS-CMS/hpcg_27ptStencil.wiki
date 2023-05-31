@@ -31,6 +31,9 @@ These are quite untidy:
 - The code could easily be simplified (SymPy will do this if required - perhaps it would help the compiler later?)
 - The generated subroutines are >10k lines, so I've just left things in this state as a first draft.
 An outstanding issue is that we want other people to make variants of this problem, with their own stencil, but it's not known whether these scripts could be simplified to the extent that they could generate a wide range of stencil based subroutines.
+- This has only been thoroughly run with the grid in the default hpcg.dat.
+In smaller grids (which can happen with no hpcg.dat in run directory, for e.g.) it can arise that MG symmetry fails.
+I'm flagging this as a known issue, but have not investigated the cause (sorry) due to noticing at end.
 
 ### LFRic based
 
